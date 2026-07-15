@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberQuest - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body class="dashboard-page">
+
+    <div id="particles-js"></div>
+
+    <div class="dashboard-container">
+        <header class="dashboard-header">
+            <div class="logo">
+                <i class="fa-solid fa-shield-halved"></i>
+                <div>
+                    <h1>CyberQuest Champ</h1>
+                    <p id="welcome-message">Welcome back!</p>
+                </div>
+            </div>
+            <div class="header-controls">
+                <select id="theme-selector" title="Change Theme">
+                    <option value="default">Default Theme</option>
+                    <option value="dark">Dark Mode</option>
+                    <option value="light">Light Mode</option>
+                </select>
+                <select id="language-selector" title="Change Language">
+                    <option value="en">English</option>
+                    <option value="hi">हिन्दी</option>
+                </select>
+                
+                <div class="profile-avatar">
+                    <img src="https://i.pravatar.cc/150?u=cyberhero" alt="User Avatar" id="avatar-button">
+                    <div class="profile-dropdown">
+                        <ul>
+                            <li><a href="#"><i class="fa-solid fa-user-circle"></i> View Profile</a></li>
+                            <li><a href="#"><i class="fa-solid fa-cog"></i> Settings</a></li>
+                            <li><a href="login.html" id="logout-link"><i class="fa-solid fa-right-from-bracket"></i> Logout</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+        </header>
+
+        <section class="progress-section">
+            <h3 data-key="progressTitle">Your Progress</h3>
+            <div class="progress-bar-full" data-progress="78">
+                <div class="progress-bar-inner" id="progress-bar-inner"></div>
+            </div>
+            <span class="progress-percent">78% Complete</span>
+            <div class="progress-stats">
+                <div><span class="stat-number" data-target="24">0</span> Quizzes</div>
+                <div><span class="stat-number" data-target="15">0</span> Practice</div>
+                <div><span class="stat-number" data-target="8">0</span> Wins</div>
+            </div>
+        </section>
+
+        <main class="main-cards-grid">
+            <div class="info-card quiz-card">
+                <i class="fa-solid fa-brain card-icon icon-quiz"></i>
+                <h3 data-key="quizzesBtn">Quizzes</h3>
+                <p>Test your knowledge</p>
+                <button class="card-btn btn-quiz">Start Quiz</button>
+            </div>
+            <div class="info-card practice-card">
+                <i class="fa-solid fa-crosshairs card-icon icon-practice"></i>
+                <h3 data-key="practiceBtn">Practice</h3>
+                <p>Sharpen your skills</p>
+                <button class="card-btn btn-practice">Practice Now</button>
+            </div>
+            <div class="info-card games-card">
+                <i class="fa-solid fa-gamepad card-icon icon-games"></i>
+                <h3 data-key="gamesBtn">Games</h3>
+                <p>Learn through play</p>
+                <button class="card-btn btn-games">Play Games</button>
+            </div>
+            <div class="info-card leaderboard-card">
+                <i class="fa-solid fa-trophy card-icon icon-leaderboard"></i>
+                <h3 data-key="leadershipTitle">Leaderboard</h3>
+                <p>Compete globally</p>
+                <button class="card-btn btn-leaderboard">View Rankings</button>
+            </div>
+        </main>
+
+        <footer class="bottom-widgets">
+            <div class="widget-card-small">
+                <div class="widget-header">
+                    <i class="fa-solid fa-calendar-day"></i>
+                    <h4 data-key="challengeTitle">Daily Challenge</h4>
+                </div>
+                <p class="widget-description">Earn 100 bonus coins today!</p>
+                <button class="card-btn btn-challenge">Take Challenge</button>
+            </div>
+            <div class="widget-card-small">
+                <div class="widget-header">
+                    <i class="fa-solid fa-award"></i>
+                    <h4>Achievement</h4>
+                </div>
+                <div class="achievement-badge">
+                    <i class="fa-solid fa-shield-virus"></i>
+                    <span>Password Master</span>
+                </div>
+            </div>
+            <div class="widget-card-small">
+                <div class="widget-header">
+                    <i class="fa-solid fa-lightbulb"></i>
+                    <h4 data-key="tipTitle">Tip of the Day</h4>
+                </div>
+                <p class="widget-description">Use unique passwords for every site.</p>
+                <a href="#" class="learn-more-link">Learn More</a>
+            </div>
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.12.0/tsparticles.bundle.min.js"></script>
+    <script src="home.js"></script>
+</body>
+</html>

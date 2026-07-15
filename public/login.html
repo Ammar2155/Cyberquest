@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberQuest - Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body class="auth-page">
+    
+    <div id="particles-js"></div>
+
+    <div class="signup-container">
+        <form class="signup-form" id="login-form">
+            <h1>CyberQuest</h1>
+            <p>Unlock Your Digital Powers!</p>
+
+            <div class="input-group">
+                <i class="fa-solid fa-user"></i>
+                <input type="text" id="username" placeholder="Username" required>
+            </div>
+
+            <div class="input-group">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" id="password" placeholder="Password" required>
+                <i class="fa-solid fa-eye" id="togglePassword" style="cursor: pointer; position: absolute; right: 15px; top: 50%; transform: translateY(-50%); color: #aaa;"></i>
+            </div>
+
+            <a href="home.html" class="button-link">Log In</a>
+
+            <div class="login-prompt">
+                Don't have an account? <a href="index.html">Sign Up</a>
+            </div>
+        </form>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.12.0/tsparticles.bundle.min.js"></script>
+    <script>
+        // Quick toggle for password visibility
+        const togglePassword = document.querySelector('#togglePassword');
+        const password = document.querySelector('#password');
+
+        togglePassword.addEventListener('click', function (e) {
+            const type = password.getAttribute('type') === 'password' ? 'text' : 'password';
+            password.setAttribute('type', type);
+            this.classList.toggle('fa-eye-slash');
+        });
+
+        // Initialize particles for the login page
+        tsParticles.load("particles-js", {
+            particles: {
+                number: { value: 50 },
+                color: { value: "#1fdd9a" },
+                links: { enable: true, color: "#1fdd9a", opacity: 0.1 },
+                move: { enable: true, speed: 1 }
+            }
+        });
+    </script>
+</body>
+</html>
